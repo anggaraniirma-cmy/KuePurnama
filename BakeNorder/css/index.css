@@ -1,0 +1,188 @@
+*{box-sizing:border-box}
+
+html, body{
+    height:100%;
+}
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#F6EFE8;
+
+    /* === STICKY FOOTER FIX === */
+    display:flex;
+    flex-direction:column;
+}
+
+
+/* ===== CONTENT ===== */
+.container{
+    flex:1;                 /* === bikin footer turun otomatis === */
+    display:flex;
+    padding:30px 40px;
+    gap:25px;
+}
+.left{width:65%}
+.right{width:35%}
+
+/* ===== CARD BOX ===== */
+.box{
+    background:#fff;
+    border-radius:15px;
+    padding:20px;
+    margin-bottom:25px;
+    box-shadow:0 2px 6px rgba(0,0,0,.08);
+}
+.box h3{
+    margin-top:0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.box h3 .lihat{
+    float: right;
+    font-size: 14px;
+    text-decoration: none;
+    color:black;
+}
+.box h3 .lihat:hover {
+    color: #5a6fe0;
+}
+.box h3 .lihatsemuanya{
+    text-decoration: none;
+    color: blue;
+    font-size: medium;
+}
+
+/* ===== MENU ===== */
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+}
+.card{text-align:center}
+.card img{
+    width:100%;
+    height:120px;
+    object-fit:cover;
+    border-radius:10px;
+}
+.card p{
+    margin:5px 0 0;
+    color:#8B5A2B;
+    font-weight:bold
+}
+
+/* ===== FORM ===== */
+.form input,
+.form textarea,
+.form select,
+.form button{
+    width:100%;
+    padding:10px;
+    margin-bottom:12px;
+    border-radius:20px;
+    border:1px solid #ddd;
+}
+.form button{
+    background:#ddd;
+    border:none;
+    font-weight:bold;
+    transition: 0.3s;
+}
+.form button:hover{
+    color: #5a6fe0;
+}
+label {
+    font-size:11px;
+    padding:10px;
+}
+
+
+/* ================= RESPONSIVE HP ================= */
+@media (max-width: 768px) {
+
+    body{font-size:14px}
+
+    header{
+        padding:12px 15px;
+    }
+
+    .navbar{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .logo{
+        flex-direction:column;
+        text-align:center;
+        gap:5px;
+    }
+
+    .logo img{
+        width:40px;
+    }
+
+    nav{
+        display:flex;
+        justify-content:center;
+        gap:15px;
+        flex-wrap:wrap;
+    }
+
+    nav a{
+        margin:0;
+        font-size:14px;
+    }
+
+    .container{
+        flex-direction:column;
+        padding:15px;
+        gap:20px;
+    }
+
+    .left,.right{
+        width:100%;
+    }
+
+    .box{
+        padding:15px;
+        border-radius:12px;
+    }
+
+    .box h3{
+        font-size:16px;
+    }
+
+    .menu-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:12px;
+    }
+
+    .card img{
+        height:100px;
+    }
+
+    .card strong{
+        font-size:14px;
+    }
+
+    .card p{
+        font-size:13px;
+    }
+
+    .form textarea{
+        min-height:80px;
+    }
+
+    .form button{
+        font-size:15px;
+        padding:12px;
+    }
+
+    footer{
+        font-size:13px;
+        padding:15px 10px;
+        line-height:1.6;
+    }
+}

@@ -1,0 +1,105 @@
+
+*{box-sizing:border-box}
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#F6EFE8;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:15px;
+}
+
+.register-box{
+    background:#fff;
+    width:360px;
+    padding:35px 30px;
+    border-radius:18px;
+    box-shadow:0 6px 15px rgba(0,0,0,.12);
+    text-align:center;
+}
+
+/* logo */
+.logo img{width:55px}
+.logo h2{margin:8px 0;color:#8B5A2B}
+.logo small{color:#777}
+
+/* form */
+form{margin-top:25px}
+
+input{
+    width:100%;
+    padding:12px 15px;
+    border-radius:25px;
+    border:1px solid #ddd;
+    font-size:14px;
+    margin-bottom:15px;
+    outline:none;
+}
+
+input:focus{
+    border-color:#8B5A2B;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border-radius:25px;
+    border:none;
+    background:#8B5A2B;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#734621;
+}
+
+.link{
+    margin-top:15px;
+    font-size:14px;
+}
+
+.link a{
+    color:#3b7fcc;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:480px){
+    .register-box{
+        width:100%;
+        padding:28px 22px;
+    }
+
+    input,button{
+        font-size:15px;
+    }
+
+    .logo img{
+        width:50px;
+    }
+}
+.field{
+    position:relative;
+    margin-bottom:15px;
+}
+
+.toggle{
+    position:absolute;
+    right:16px;
+    top:50%;
+    transform:translateY(-50%);
+    cursor:pointer;
+    font-size:20px;
+    color:#8B5A2B;
+    line-height:1;
+    
+}
+
+
