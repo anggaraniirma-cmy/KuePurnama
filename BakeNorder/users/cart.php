@@ -26,7 +26,7 @@ include "../footernav/navbar.php";
     <?php if(empty($_SESSION['cart'])): ?>
         <div class="empty">
             <p>Keranjang kamu masih kosong</p>
-            <a href="index.php" class="btn-back">← Kembali Belanja</a>
+            <a href="../index.php" class="btn-back">← Kembali Belanja</a>
         </div>
  
     <?php else: ?>
